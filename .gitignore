@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native build artifacts (keep custom Kotlin sources tracked)
+/ios
+/android/.gradle/
+/android/build/
+/android/local.properties
+/android/app/build/
+/android/app/.cxx/
+/android/app/debug.keystore
+.kotlin/
+
+# Signing keys & local certificates (never commit!)
+*.orig.*
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+
+# Built binaries & release artifacts
+*.aab
+*.apk
+*.idsig
+*.zip
+
+# Local tooling / workspace scratch
+.env
+.env*.local
+.claude/
+AGENTS.md
+MEDIASESSION_ALL_SOURCE.md
+LOCAL_BUILD_GUIDE.md
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.metro-health-check*
+*.tsbuildinfo
+.DS_Store
